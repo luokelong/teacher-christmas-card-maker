@@ -1,0 +1,8 @@
+{
+  "name": "Teacher Christmas Card Maker",
+  "description": "Create and print 100% vector cartoon fill-in-the-blank Christmas appreciation cards for teachers in US Letter and A4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
