@@ -1,3 +1,4 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
 # Teacher Christmas Card Maker
 
 Create a joyful, print-ready cartoon Christmas appreciation card for your favorite teacher right from your browser—no design software required. **Teacher Christmas Card Maker** features playful hand-drawn holiday doodles (Christmas stocking, holly sprigs, Santa hat, cheerful holiday elf, smiling Rudolph reindeer, marker, and candy cane), four customizable fill-in-the-blank boxes, instant US Letter and A4 paper sizing, and 100% crisp vector PDF output.
